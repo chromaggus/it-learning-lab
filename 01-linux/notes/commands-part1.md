@@ -1,4 +1,4 @@
-# Commands
+# Commands cd, ls, touch, file, cat, less, history, cp 
 
 ## cd
 
